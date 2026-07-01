@@ -1,0 +1,48 @@
+# ─── Secrets (NEVER commit) ───────────────────────────────────────────
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.win
+frontend/.env.local
+
+# ─── Python ───────────────────────────────────────────────────────────
+venv/
+venv-win/
+venv311/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ─── Node / Next.js ───────────────────────────────────────────────────
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+
+# ─── Runtime data / recordings / storage ──────────────────────────────
+recordings/
+storage/
+backend/data/
+backend/storage/
+data/
+*.mp4
+*.avi
+
+# ─── Logs / OS / editor ───────────────────────────────────────────────
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ─── Docker volumes (if bind-mounted locally) ─────────────────────────
+pgdata/
+minio_data/
